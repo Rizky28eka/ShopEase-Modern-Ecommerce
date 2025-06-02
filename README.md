@@ -1,7 +1,5 @@
 # ShopEase - Modern E-Commerce Mobile App
 
-**Five-Word Summary**:
-
 ## Project Overview
 
 ShopEase is a modern e-commerce mobile application built with Flutter, offering a seamless shopping experience with a focus on user-friendly interface and smooth navigation. The app implements a complete shopping flow from product browsing to checkout, following modern design principles and best practices in mobile development.
