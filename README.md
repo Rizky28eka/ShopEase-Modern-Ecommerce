@@ -91,40 +91,14 @@ The app uses local assets for images and icons, organized in the following struc
 
 ## Demo / Screenshots
 
-### Login Screen
-
-![Login Screen](assets/screenshots/login_screen.png)
-_User authentication screen with email and password fields_
-
-### Register Screen
-
-![Register Screen](assets/screenshots/register_screen.png)
-_New user registration screen with form fields_
-
-### Home Screen
-
-![Home Screen](assets/screenshots/home_screen.png)
-_Modern and responsive home screen with featured products and categories_
-
-### Product Details
-
-![Product Details](assets/screenshots/detail_screen.png)
-_Detailed product view with images, description, and pricing_
-
-### Shopping Cart
-
-![Shopping Cart](assets/screenshots/cart_screen.png)
-_Shopping cart with product list and checkout options_
-
-### Checkout Process
-
-![Checkout](assets/screenshots/checkout_screen.png)
-_Streamlined checkout process with multiple payment options_
-
-### Payment Selection
-
-![Payment](assets/screenshots/payment_screen.png)
-_Secure payment method selection interface_
+| Screen          | Screenshot                                                 | Description                                                             |
+| --------------- | ---------------------------------------------------------- | ----------------------------------------------------------------------- |
+| Login           | ![Login Screen](assets/screenshots/login_screen.png)       | User authentication screen with email and password fields               |
+| Register        | ![Register Screen](assets/screenshots/register_screen.png) | New user registration screen with form fields                           |
+| Home            | ![Home Screen](assets/screenshots/home_screen.png)         | Modern and responsive home screen with featured products and categories |
+| Product Details | ![Product Details](assets/screenshots/detail_screen.png)   | Detailed product view with images, description, and pricing             |
+| Shopping Cart   | ![Shopping Cart](assets/screenshots/cart_screen.png)       | Shopping cart with product list and checkout options                    |
+| Checkout        | ![Checkout](assets/screenshots/checkout_screen.png)        | Streamlined checkout process with multiple payment options              |
 
 ## Future Improvements
 
