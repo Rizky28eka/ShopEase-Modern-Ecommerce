@@ -1,129 +1,96 @@
-# ShopEase - Modern E-Commerce Mobile App
+<div align="right">
 
-## Project Overview
+**English** · [Bahasa Indonesia](README.id.md)
 
-ShopEase is a modern e-commerce mobile application built with Flutter, offering a seamless shopping experience with a focus on user-friendly interface and smooth navigation. The app implements a complete shopping flow from product browsing to checkout, following modern design principles and best practices in mobile development.
+</div>
 
-## Prototype
+# ShopEase: e-commerce app from welcome to payment
 
-Check out the interactive prototype of ShopEase on Instagram: [View Prototype](https://www.instagram.com/p/CzThPV3Svl1/)
+[![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)](#tech-stack)
+[![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)](#tech-stack)
 
-## Problem Statement
+ShopEase is a shopping app interface built from a Figma design. It covers welcome, register and login, a product home, product detail, cart with coupons, shipping address, checkout summary and payment method selection.
 
-Traditional e-commerce apps often suffer from complex navigation, cluttered interfaces, and inefficient checkout processes. ShopEase addresses these issues by providing a streamlined, intuitive shopping experience that prioritizes user engagement and conversion.
+**Product form:** a mobile app for Android and iOS. It is a UI study with sample products, not a store.
 
-## Target Users / Use Cases
+## Table of contents
 
-- Mobile shoppers looking for a smooth shopping experience
-- Users who prefer quick and easy product browsing
-- Customers who value clear product information and easy checkout
-- Retail businesses seeking to modernize their mobile presence
+- [Screenshots](#screenshots)
+- [Background](#background)
+- [Features](#features)
+- [Architecture](#architecture)
+- [Tech stack](#tech-stack)
+- [Testing](#testing)
+- [Status](#status)
+- [Getting started](#getting-started)
+- [Author](#author)
 
-## Tech Stack
+## Screenshots
 
-- Flutter (^3.8.0)
-- Dart SDK
-- Google Fonts
-- Material Design
-- Cupertino Icons
+|   |   |   |   |
+|---|---|---|---|
+| <img src="assets/screenshots/home_screen.png" alt="ShopEase 1" width="200" /> | <img src="assets/screenshots/detail_screen.png" alt="ShopEase 2" width="200" /> | <img src="assets/screenshots/cart_screen.png" alt="ShopEase 3" width="200" /> | <img src="assets/screenshots/checkout_screen.png" alt="ShopEase 4" width="200" /> |
 
-## Methodology / Workflow
+Demo video: [Instagram](https://www.instagram.com/p/CzThPV3Svl1/)
 
-The project follows a structured approach to mobile app development:
+## Background
 
-1. UI/UX Design Implementation
-2. Screen-by-Screen Development
-3. Feature Integration
-4. Testing and Refinement
-5. Performance Optimization
+Turning a Figma file into Flutter widgets is daily work for a mobile developer. This project follows one design closely across eight screens and keeps the dependencies down to Google Fonts.
 
-## Project Structure
+## Features
 
+**Account**
+- Welcome, register and login with Remember me.
+
+**Shopping**
+- Home with products and a dashboard drawer.
+- Product detail with quantity and Add to cart.
+- Cart with coupon code, subtotal, delivery fee and total.
+
+**Checkout**
+- Shipping address with change address.
+- Order summary and payment method selection.
+
+## Architecture
+
+```mermaid
+flowchart LR
+    U["User"] --> S["Flutter screens"]
+    S --> W["Shared widgets and theme"]
+    S --> D["Sample data in Dart<br/>no back end"]
 ```
-lib/
-├── screens/
-│   ├── welcome_screens.dart
-│   ├── register_screens.dart
-│   ├── home_screens.dart
-│   ├── cart_screens.dart
-│   ├── detail_product_screen.dart
-│   ├── checkout_screens.dart
-│   └── select_payment_screens.dart
-├── services/
-├── main.dart
-└── core.dart
+
+## Tech stack
+
+| Layer | Technology |
+| --- | --- |
+| Language and framework | Flutter, Dart (SDK `^3.8.0`) |
+| Interface | Google Fonts |
+
+## Testing
+
+No project tests yet. The only test is the counter test that `flutter create` generates, and it does not match this app.
+
+## Status
+
+A UI slicing project for practice and portfolio. Screens run on static sample data: there is no back end, real sign-in or payment, and the code is not production ready.
+
+## Getting started
+
+### Requirements
+
+- Flutter 3.32 or a later 3.x release (Dart SDK `^3.8.0`)
+
+### Run
+
+```bash
+git clone https://github.com/Rizky28eka/shopease.git
+cd shopease
+flutter pub get
+flutter run
 ```
 
-## Key Features
+## Author
 
-- User Authentication (Welcome & Registration)
-- Product Browsing and Search
-- Detailed Product Views
-- Shopping Cart Management
-- Secure Checkout Process
-- Payment Method Selection
-- Responsive Design
-- Portrait Mode Optimization
-
-## Data Source & Preprocessing
-
-The app uses local assets for images and icons, organized in the following structure:
-
-- assets/images/
-- assets/icon/
-- assets/banner/
-
-## Challenges & Solutions
-
-1. **UI Consistency**: Implemented Material Design guidelines for consistent user experience
-2. **Navigation Flow**: Created intuitive navigation between screens
-3. **State Management**: Implemented efficient state handling for cart and checkout
-4. **Performance**: Optimized asset loading and screen transitions
-
-## Results & Impact
-
-- Clean and modern user interface
-- Smooth navigation between screens
-- Efficient shopping cart management
-- Streamlined checkout process
-
-## Demo / Screenshots
-
-| Screen          | Screenshot                                                 | Description                                                             |
-| --------------- | ---------------------------------------------------------- | ----------------------------------------------------------------------- |
-| Login           | ![Login Screen](assets/screenshots/login_screen.png)       | User authentication screen with email and password fields               |
-| Register        | ![Register Screen](assets/screenshots/register_screen.png) | New user registration screen with form fields                           |
-| Home            | ![Home Screen](assets/screenshots/home_screen.png)         | Modern and responsive home screen with featured products and categories |
-| Product Details | ![Product Details](assets/screenshots/detail_screen.png)   | Detailed product view with images, description, and pricing             |
-| Shopping Cart   | ![Shopping Cart](assets/screenshots/cart_screen.png)       | Shopping cart with product list and checkout options                    |
-| Checkout        | ![Checkout](assets/screenshots/checkout_screen.png)        | Streamlined checkout process with multiple payment options              |
-
-## Future Improvements
-
-1. Implement user authentication backend
-2. Add product search functionality
-3. Integrate payment gateway
-4. Add user reviews and ratings
-5. Implement wishlist feature
-6. Add push notifications
-7. Implement dark mode
-
-## Lessons Learned
-
-- Importance of proper state management in Flutter
-- Best practices for asset organization
-- Efficient screen navigation patterns
-- Mobile-first design principles
-
-## Installation & Setup Guide
-
-1. Ensure you have Flutter SDK installed (version ^3.8.0)
-2. Clone the repository
-3. Run `flutter pub get` to install dependencies
-4. Run `flutter run` to start the application
-
-## Credits / Acknowledgments
-
-- Flutter Team for the amazing framework
-- Google Fonts for typography
-- Material Design team for UI guidelines
+**Rizky Eka Haryadi**  
+[GitHub](https://github.com/Rizky28eka) · [LinkedIn](https://www.linkedin.com/in/rizky28eka/) · [Portfolio](https://heyeka.io)
